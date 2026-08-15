@@ -1,3 +1,5 @@
+
+
 # yonxao-mindmap
 
 [![GitHub Release](https://img.shields.io/github/v/release/yonxao/yonxao-mindmap?logo=github&logoColor=white)](https://github.com/yonxao/yonxao-mindmap/releases/latest) [![Changelog](https://img.shields.io/badge/Changelog-View-orange?logo=gitbook&logoColor=white)](https://github.com/yonxao/yonxao-mindmap/blob/main/CHANGELOG.md) [![Obsidian](https://img.shields.io/badge/Obsidian-1.12.7%2B-7C3AED?logo=obsidian&logoColor=white)](https://community.obsidian.md/plugins/yonxao-mindmap) [![Platform](https://img.shields.io/badge/Platform-desktop%20%26%20mobile-5865F2)](https://github.com/yonxao/yonxao-mindmap/blob/main/manifest.json) [![License](https://img.shields.io/badge/License-AGPL--3.0-green)](https://github.com/yonxao/yonxao-mindmap/blob/main/LICENSE) [![中文文档](https://img.shields.io/badge/中文文档-查看-blue?logo=readthedocs&logoColor=white)](https://github.com/yonxao/yonxao-mindmap/blob/main/README.zh-CN.md)
@@ -648,7 +650,7 @@ A language option is also available in preferences. The initial default language
 - Türkçe
 - Tiếng Việt
 - ไทย
-- हिन्दी
+- हिन्दī
 
 ### Config Trimming
 
@@ -711,7 +713,7 @@ The plugin maintains an internal clipboard for topic-level copy/cut/paste:
 ### Manual Installation
 
 1. Download the latest `yonxao-mindmap.zip`
-2. Extract to your Obsidian plugins directory (`.obsidian/plugins/`)
+2. Extract it so the contents are placed inside `.obsidian/plugins/yonxao-mindmap/`
 3. Enable the plugin in Obsidian settings
 
 ## 📄 License
